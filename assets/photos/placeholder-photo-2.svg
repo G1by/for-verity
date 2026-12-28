@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+  <rect width="600" height="750" fill="#e3d5bf"/>
+  <rect x="6" y="6" width="588" height="738" fill="none" stroke="#8a6f56" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="300" cy="250" r="85" fill="#b3925e" opacity="0.5"/>
+  <text x="300" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#8a6f56" opacity="0.8">photo 2</text>
+  <text x="300" y="710" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8a6f56" opacity="0.55">placeholder photo</text>
+</svg>
